@@ -1,7 +1,7 @@
 # How to configure Codecov in Azure Pipeline
 
-1. Il faut ajouter la clé du projet Codecov comme variable secrète dans le pipeline. Voir la section [Set secret variables](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables?view=azure-devops&tabs=yaml%2Cbatch#secret-variables) dans la documentation d'Azure Pipelines.
-2. Il faut ensuite explicitement définir la variable d'environnement `CODECOV_TOKEN` dans le bloc script servant à téléverser le rapport de couverture à Codecov. Voir la section [Set secret variables](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables?view=azure-devops&tabs=yaml%2Cbatch#secret-variables) dans la documentation d'Azure Pipelines.
+1. You need to add the Codecov project key as a secret variable your Azure pipeline. See section [Set secret variables](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables?view=azure-devops&tabs=yaml%2Cbatch#secret-variables) in the Azure Pipelines documentation.
+2. You then must explicitly define the `CODECOV_TOKEN` environment variable in the script block used to upload the coverage report to Codecov. See section [Set secret variables](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables?view=azure-devops&tabs=yaml%2Cbatch#secret-variables) in the Azure Pipelines documentation.
 
 ![image](https://user-images.githubusercontent.com/10170372/233134808-368ac3f6-0874-43ae-b6a9-d916647a598e.png)
 
