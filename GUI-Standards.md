@@ -1,4 +1,4 @@
-# Window
+# Title of Windows and Dialogs
 
 Title of all windows and dialogs should be capitalized in English, but not in French.
 
